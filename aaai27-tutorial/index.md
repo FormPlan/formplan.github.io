@@ -37,7 +37,22 @@ Much of Part II is based on [FormPlan](/), our library of formally verified tool
 
 ## Schedule
 
-Coming soon.
+**Wednesday, February 17, 2027, 2:00pm–6:00pm, Montréal, Canada**
+
+| Time | Session | Speaker |
+|---|---|---|
+| | **Part I: AI for Theorem Proving** | |
+| 2:00–&#8288;2:20 | What are interactive theorem provers? | Mohammad&nbsp;Abdulaziz |
+| 2:20–&#8288;2:40 | AI for theorem proving: history and hammers | Mohammad&nbsp;Abdulaziz |
+| 2:40–&#8288;3:05 | Agentic theorem proving | Maximilian&nbsp;Schäffeler |
+| | **Part II: Theorem Provers for AI** | |
+| 3:05–&#8288;3:30 | Foundations of AI planning | Mohammad&nbsp;Abdulaziz |
+| *3:30–&#8288;4:00* | *Coffee break* | |
+| 4:00–&#8288;4:20 | Verifying planning algorithms | Maximilian&nbsp;Schäffeler |
+| 4:20–&#8288;5:00 | Planning languages: formal semantics and verified validation | Mohammad&nbsp;Abdulaziz |
+| | **Part III: Hands-on Session** | |
+| 5:00–&#8288;5:50 | Verifying an executable A\* with a coding agent | Maximilian&nbsp;Schäffeler,<br>Mohammad&nbsp;Abdulaziz |
+| 5:50–&#8288;6:00 | Wrap-up and Q&A | Mohammad&nbsp;Abdulaziz |
 
 ## Prerequisites and Setup
 
